@@ -1,0 +1,101 @@
+# .gitignore for WinUI (WinUI 3) / .NET projects
+# Generated to ignore common Visual Studio, .NET, and Windows artifacts
+
+# Build outputs
+**/bin/
+**/obj/
+
+# VS specific
+**/.vs/
+**/.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+**/.idea/
+*.sln.iml
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+# Visual Studio publish profile
+**/PublishProfiles/
+
+# Rider and ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# OS files
+[Tt]humbs.db
+ehthumbs.db
+*.DS_Store
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs
+*.log
+
+# AppBundle / packaging outputs
+AppPackages/
+*.appx
+*.msix
+*.msixbundle
+*.appxbundle
+*.appinstaller
+*.appxupload
+
+# Windows App SDK / WinUI generated files
+*.pri
+*.pri.*
+*.msixvc
+
+# ClickOnce
+publish/
+
+# Certificates
+*.pfx
+
+# Visual Studio Code workspace storage
+.history/
+
+# Razor / scaffolding
+ScaffoldedFiles/
+
+# User secrets
+secrets.json
+appsettings.Development.json
+
+# Tooling
+.vsconfig
+.nuget/packages/
+
+# Build artifacts from dotnet publish
+**/publish/
+**/publish-output/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Assembly and symbol outputs
+*.dll
+*.exe
+*.pdb
+
+# Generated XAML intermediate files
+obj/**/*.g.cs
+obj/**/*.g.i.cs
+obj/**/*.g.winmd
+
+# Ignore generated resource files (PRI files are often created by tooling)
+**/*.pri
+
+# Optional: ignore Assets/Clock.ico if you want to avoid committing icon files
+# Assets/Clock.ico
